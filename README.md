@@ -102,7 +102,7 @@ jobs:
 | --------------- | ----------------------- | --------------------------------------------------------------------------- |
 | `recipe-dir`    | `.`                     | Path to the recipe workspace to validate.                                   |
 | `version`       | `latest`                | Version of `@introspection-ai/cli` to run. `latest` always uses the newest published CLI; pin an exact version for reproducible CI. |
-| `node-version`  | `24`                    | Node.js version used to run the CLI (requires Node 24+).                    |
+| `node-version`  | `26`                    | Node.js version used to run the CLI (requires Node 26+).                    |
 | `upload-report` | `true`                  | Upload the JSON diagnostics report as a build artifact (`recipe-check-report`), even on failure. |
 | `comment`       | `true`                  | On a pull request, post the result as one comment, updated in place on each run. |
 | `github-token`  | `${{ github.token }}`   | Token used to post that comment. |
