@@ -14,9 +14,9 @@ inputs:
     required: false
     default: "latest"
   node-version:
-    description: Node.js version used to run the CLI (requires Node 24+).
+    description: Node.js version used to run the CLI (requires Node 26+).
     required: false
-    default: "24"
+    default: "26"
   upload-report:
     description: Upload the JSON diagnostics report as a build artifact.
     required: false
